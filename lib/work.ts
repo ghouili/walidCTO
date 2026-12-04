@@ -132,6 +132,7 @@ export const work: WorkEntry[] = [
       ],
       outcome: [
         "Live in production at sabboura.tn with teacher-verified lessons open to any visitor.",
+        "Selected for incubation at TICDCE (Tunis International Center for Digital Cultural Economy), Cohort 6, since June 2026.",
         "A cost model where recorded lessons cost cents and live AI is spent only on demand.",
         "A product a non-technical founder could sell as prepaid cards from day one.",
       ],
@@ -489,18 +490,28 @@ export type Credential = { period: string; role: string; org: string };
 export const credentials: Credential[] = [
   { period: "2023 — Now", role: "Founder & CTO", org: "InnoviaBurst, Tunis" },
   {
-    period: "2023 — Now",
-    role: "Teacher",
+    period: "June 2026 — Now",
+    role: "Founder, Sabboura",
+    org: "Incubated at TICDCE, Cohort 6",
+  },
+  {
+    period: "2026 — Now",
+    role: "University Lecturer, Computer Science",
     org: "IMSET (Honoris United)",
   },
   {
-    period: "2025 - Now",
-    role: "Training Partner",
+    period: "Nov 2026",
+    role: "AI Trainer",
+    org: "Ministry of Cultural Affairs, Tunisia",
+  },
+  {
+    period: "2025 — Now",
+    role: "Technical Trainer",
     org: "Smart Tunisian Technoparks — تونس للأقطاب التكنولوجية",
   },
   {
-    period: "Focus",
-    role: "Software Architecture",
-    org: "End-to-end product delivery",
+    period: "Ongoing",
+    role: "AI Integration Mentor",
+    org: "Private mentoring for developers and teams",
   },
 ];

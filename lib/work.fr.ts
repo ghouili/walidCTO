@@ -87,6 +87,7 @@ export const workFr: WorkEntry[] = [
       ],
       outcome: [
         "En production sur sabboura.tn, avec des leçons vérifiées par des enseignants accessibles à tout visiteur.",
+        "Sélectionné pour l'incubation au TICDCE (Tunis International Center for Digital Cultural Economy), cohorte 6, depuis juin 2026.",
         "Un modèle de coûts où une leçon enregistrée coûte quelques centimes et où l'IA en direct n'est utilisée qu'à la demande.",
         "Un produit qu'un fondateur non technique pouvait vendre sous forme de cartes prépayées dès le premier jour.",
       ],
@@ -439,18 +440,28 @@ export const credentialsFr: Credential[] = [
     org: "InnoviaBurst, Tunis",
   },
   {
-    period: "2023 · aujourd'hui",
-    role: "Enseignant en informatique",
+    period: "Juin 2026 · aujourd'hui",
+    role: "Fondateur, Sabboura",
+    org: "Incubé au TICDCE, cohorte 6",
+  },
+  {
+    period: "2026 · aujourd'hui",
+    role: "Enseignant universitaire en informatique",
     org: "IMSET (Honoris United)",
   },
   {
+    period: "Nov. 2026",
+    role: "Formateur IA",
+    org: "Ministère des Affaires culturelles, Tunisie",
+  },
+  {
     period: "2025 · aujourd'hui",
-    role: "Partenaire formation",
+    role: "Formateur technique",
     org: "Smart Tunisian Technoparks · تونس للأقطاب التكنولوجية",
   },
   {
-    period: "Spécialité",
-    role: "Architecture logicielle",
-    org: "Conception et livraison de produits de bout en bout",
+    period: "En continu",
+    role: "Mentor en intégration de l'IA",
+    org: "Accompagnement privé de développeurs et d'équipes",
   },
 ];

@@ -105,7 +105,7 @@ export const en = {
       {
         name: "Sabboura",
         url: "https://sabboura.tn/",
-        desc: "an AI tutor for Tunisian bac students",
+        desc: "an AI tutor for Tunisian bac students, incubated at TICDCE (Cohort 6)",
       },
       {
         name: "Tnajem",
@@ -115,7 +115,7 @@ export const en = {
     ],
     and: "and",
     teach:
-      "I also teach computer science at IMSET (part of Honoris United Universities).",
+      "I also teach computer science at IMSET (part of Honoris United Universities), train teams on practical AI, most recently for the Tunisian Ministry of Cultural Affairs, and mentor developers on AI integration.",
     p2: "I split my week between writing production code, reviewing other people's, and explaining all of it to engineering students. That mix is the whole pitch — I'm a working engineer, not a slide-deck consultant.",
   },
   explainer: {

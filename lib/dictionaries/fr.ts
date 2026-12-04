@@ -95,7 +95,7 @@ export const fr: Dictionary = {
       {
         name: "Sabboura",
         url: "https://sabboura.tn/",
-        desc: "un tuteur IA pour les bacheliers tunisiens",
+        desc: "un tuteur IA pour les bacheliers tunisiens, incubé au TICDCE (cohorte 6)",
       },
       {
         name: "Tnajem",
@@ -105,7 +105,7 @@ export const fr: Dictionary = {
     ],
     and: "et",
     teach:
-      "J'enseigne aussi l'informatique à l'IMSET (Honoris United Universities).",
+      "J'enseigne aussi l'informatique à l'IMSET (Honoris United Universities), je forme des équipes à l'IA appliquée, dernièrement pour le ministère des Affaires culturelles, et j'accompagne des développeurs sur l'intégration de l'IA.",
     p2: "Je partage ma semaine entre écrire du code de production, relire celui des autres et expliquer tout cela à des étudiants en informatique. Ce mélange, c'est tout l'argument : je suis un ingénieur en activité, pas un consultant à slides.",
   },
   explainer: {
