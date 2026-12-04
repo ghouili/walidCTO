@@ -29,7 +29,7 @@ export const site = {
   /** TODO: replace the GitHub placeholder with the real profile URL. */
   social: {
     linkedin: "https://www.linkedin.com/in/walid-ghouili-b485b01b5/",
-    github: "https://github.com/walidghouili",
+    github: "https://github.com/ghouili",
     company: "https://innoviaburst.com",
   },
   /** External scheduling link for "Book a call" / "Book a 30-min call". */

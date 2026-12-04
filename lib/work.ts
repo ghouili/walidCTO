@@ -510,6 +510,11 @@ export const credentials: Credential[] = [
     org: "Smart Tunisian Technoparks — تونس للأقطاب التكنولوجية",
   },
   {
+    period: "Sept 2026",
+    role: "Speaker",
+    org: "AI-Forward Summit 2026 (AICTO, Arab League), Hammamet",
+  },
+  {
     period: "Ongoing",
     role: "AI Integration Mentor",
     org: "Private mentoring for developers and teams",

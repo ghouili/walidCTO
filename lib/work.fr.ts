@@ -460,6 +460,11 @@ export const credentialsFr: Credential[] = [
     org: "Smart Tunisian Technoparks · تونس للأقطاب التكنولوجية",
   },
   {
+    period: "Sept. 2026",
+    role: "Intervenant",
+    org: "AI-Forward Summit 2026 (AICTO, Ligue arabe), Hammamet",
+  },
+  {
     period: "En continu",
     role: "Mentor en intégration de l'IA",
     org: "Accompagnement privé de développeurs et d'équipes",

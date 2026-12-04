@@ -64,8 +64,15 @@ export function siteGraph(locale: Locale) {
     worksFor: { "@id": ids.innoviaburst },
     alumniOf: {
       "@type": "CollegeOrUniversity",
-      name: "IMSET — Honoris United Universities",
+      name: "Higher Institute of Technological Studies (ISET) of Bizerte",
     },
+    affiliation: [
+      { "@type": "CollegeOrUniversity", name: "IMSET — Honoris United Universities" },
+      {
+        "@type": "Organization",
+        name: "TICDCE — Tunis International Center for Digital Cultural Economy",
+      },
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: site.location.city,
@@ -86,7 +93,11 @@ export function siteGraph(locale: Locale) {
       "NestJS",
       "Node.js",
       "Django",
-      "FastAPI",
+      "TypeScript",
+      "React",
+      "LLM integration",
+      "Speech AI (STT / TTS)",
+      "AI training",
       "PostgreSQL",
       "MongoDB",
       "Flutter",
