@@ -46,13 +46,6 @@ export const testimonials: Testimonial[] = [
     roleCompany: "{{ROLE_COMPANY}}",
     linkedinUrl: "{{LINKEDIN_URL}}",
   },
-  // TODO(testimonials): ask Guid'Up.
-  {
-    quote: "{{QUOTE}}",
-    name: "{{NAME}}",
-    roleCompany: "{{ROLE_COMPANY}}",
-    linkedinUrl: "{{LINKEDIN_URL}}",
-  },
 ];
 
 function isFilled(t: Testimonial): boolean {

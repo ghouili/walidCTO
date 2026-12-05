@@ -17,7 +17,6 @@ order. Tick as you go.
   - [ ] Débarras Aurea
   - [ ] Fresh Tenancy
   - [ ] Zorro Services
-  - [ ] Guid'Up
 - [ ] **GitHub URL** in [`lib/site.ts`](../lib/site.ts) (`social.github` is
       marked TODO as a placeholder). It's in the footer and in the JSON-LD
       `sameAs`.
@@ -182,6 +181,6 @@ done
       InnoviaBurst company page link if it points to the old host.
 - [ ] Calendly profile, GitHub profile, email signature: new URL.
 - [ ] Ask the clients whose case studies are live (Facturra, Sabboura,
-      Simplify for Kids, Guid'Up, Styly, Tnajem, Débarras Aurea, Zorro
+      Simplify for Kids, Styly, Tnajem, Débarras Aurea, Zorro
       Services, Fresh Tenancy) whether they'd link to their case study from
       their own site's credits or footer.

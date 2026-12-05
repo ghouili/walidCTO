@@ -146,7 +146,7 @@ export const servicePagesFr: ServicePage[] = [
         a: "À vous, dès le premier jour : dépôts, infrastructure et documentation. Vous pouvez internaliser le produit, me garder sous contrat mensuel pour le faire évoluer, ou le confier à votre propre équipe. Pas de lock-in.",
       },
     ],
-    relatedCaseStudies: ["sabboura", "guidup", "styly"],
+    relatedCaseStudies: ["sabboura", "styly", "tnajem"],
   },
   {
     slug: "workshops",

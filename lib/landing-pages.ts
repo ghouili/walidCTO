@@ -94,9 +94,9 @@ export const landingPages: LandingPage[] = [
         body: "Real-time voice AI tutor with a cost model built in. From first commit to production in under two months, with CI/CD on every push.",
       },
       {
-        client: "Guid'Up",
-        sector: "Travel · Web + Flutter",
-        body: "Took over after an abandoned previous build. App, back-office and site rebuilt from one monorepo, every account in the client's name.",
+        client: "Styly",
+        sector: "Marketplace · React Native",
+        body: "Cross-platform marketplace app live on Google Play, MERN back-end, store accounts in the owner's name with a repeatable release process.",
       },
     ],
     faq: [
@@ -188,9 +188,9 @@ export const landingPages: LandingPage[] = [
         body: "Tuteur IA vocal en temps réel, avec un modèle de coûts pensé dès le départ. Du premier commit à la production en moins de deux mois, CI/CD à chaque push.",
       },
       {
-        client: "Guid'Up",
-        sector: "Tourisme · Web + Flutter",
-        body: "Reprise après un premier développement abandonné. Application, back-office et site reconstruits depuis un seul monorepo, chaque compte au nom du client.",
+        client: "Styly",
+        sector: "Marketplace · React Native",
+        body: "Application marketplace multiplateforme en ligne sur Google Play, back-end MERN, comptes stores au nom de la propriétaire et processus de release reproductible.",
       },
     ],
     faq: [
@@ -281,9 +281,9 @@ export const landingPages: LandingPage[] = [
         body: "Architecture for the French 2026 e-invoicing mandate, positioned as a compatible solution connected to an approved platform so customers never get locked in.",
       },
       {
-        client: "Guid'Up",
-        sector: "Travel · Web + Flutter",
-        body: "App, back-office, API and site delivered from one monorepo with CI/CD, and every store and cloud account set up in the client's name.",
+        client: "Tnajem",
+        sector: "EdTech marketplace · Next.js",
+        body: "Two-sided live-class marketplace with trust rules enforced by the product, hosted in Tunisia with CI/CD on every push to production.",
       },
     ],
     faq: [
@@ -373,9 +373,9 @@ export const landingPages: LandingPage[] = [
         body: "Architecture pensée pour la réforme de la facturation électronique 2026, en solution compatible connectée à une Plateforme Agréée, pour que les clients ne soient jamais captifs.",
       },
       {
-        client: "Guid'Up",
-        sector: "Tourisme · Web + Flutter",
-        body: "Application, back-office, API et site livrés depuis un seul monorepo avec CI/CD, et chaque compte store et cloud créé au nom du client.",
+        client: "Tnajem",
+        sector: "Marketplace EdTech · Next.js",
+        body: "Marketplace de cours en direct à deux faces, règles de confiance appliquées par le produit, hébergée en Tunisie avec CI/CD à chaque mise en production.",
       },
     ],
     faq: [

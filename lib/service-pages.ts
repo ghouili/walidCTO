@@ -177,7 +177,7 @@ export const servicePages: ServicePage[] = [
         a: "You do, from day one — repositories, infrastructure, and documentation. You can take it in-house, keep me on a retainer to grow it, or hand it to your own team. No lock-in.",
       },
     ],
-    relatedCaseStudies: ["sabboura", "guidup", "styly"],
+    relatedCaseStudies: ["sabboura", "styly", "tnajem"],
   },
   {
     slug: "workshops",

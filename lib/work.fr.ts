@@ -151,52 +151,6 @@ export const workFr: WorkEntry[] = [
     },
   },
   {
-    slug: "guidup",
-    client: "Guid'Up Tunisia",
-    sector: "Voyage / Tourisme · Tunisie · Web + mobile",
-    outcome:
-      "Une app de guide de voyage sur six destinations, un back-office et un site vitrine, livrés comme un seul produit.",
-    caption:
-      "Guide culturel et écologique du nord de la Tunisie avec packs hors ligne, audioguides et réservations. Application Flutter en production, dashboard et site Next.js, un seul monorepo.",
-    url: "https://guidup.tn/",
-    caseStudy: {
-      seoTitle: "Guid'Up : app de guide de voyage et back-office (cas client)",
-      metaDescription:
-        "App de guide de voyage Flutter avec packs hors ligne et audioguides, back-office et site Next.js : comment nous avons livré Guid'Up depuis un monorepo.",
-      h1: "Guid'Up : une app de guide de voyage, un back-office et un site pour le nord de la Tunisie",
-      intro:
-        "Guid'Up fait découvrir six destinations peu visitées du nord de la Tunisie (Testour, Téboursouk, Thibar et d'autres) aux voyageurs qui cherchent culture et nature hors des circuits habituels. La fondatrice avait besoin d'une application mobile, d'un outil pour gérer les contenus et les réservations, et d'un site public, lancés ensemble.",
-      challenge:
-        "Remplacer un premier développement abandonné par un produit que la cliente pouvait gérer seule : contenus multi-destinations, usage hors ligne dans des zones mal couvertes, réservations sans paiement en ligne au lancement, et une qualité prête pour les stores avec un budget fixe.",
-      approach: [
-        "Le design board V2 comme unique source de vérité : l'app a été reconstruite autour, en conservant les animations que la cliente aimait dans la version précédente.",
-        "Packs de destinations hors ligne, cartes OpenStreetMap et audioguides en synthèse vocale, remplaçables par une voix humaine, pour que l'app fonctionne sur le terrain.",
-        "Comptes stores et infrastructure ouverts au nom de la cliente et exploités par InnoviaBurst : aucune dépendance envers un prestataire.",
-        "App, dashboard, API et site livrés depuis un seul monorepo, avec une CI/CD qui déploie en production à chaque push.",
-      ],
-      built: [
-        "Application mobile Flutter en production (connexion e-mail + Google, packs hors ligne, réservations)",
-        "Dashboard d'administration Next.js pour les destinations, les points d'intérêt et les réservations",
-        "Site vitrine Next.js au style carnet de voyage illustré",
-        "API Node.js, dockerisée, déployée via GitHub Actions",
-      ],
-      outcome: [
-        "App et site lancés ensemble sous guidup.tn.",
-        "Une cliente propriétaire de tous ses comptes, qui publie du contenu sans développeur.",
-        "Des contrôles qualité (analytics, animations, retours haptiques, vérifications avant publication) en place dès le premier jour.",
-      ],
-      stack: [
-        "Flutter",
-        "MERN · Next.js",
-        "Node.js",
-        "MongoDB",
-        "Docker",
-        "GitHub Actions",
-      ],
-      relatedService: "mvp-development",
-    },
-  },
-  {
     slug: "styly",
     client: "Styly",
     sector: "Marketplace · Mobile first",

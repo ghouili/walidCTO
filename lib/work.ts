@@ -196,52 +196,6 @@ export const work: WorkEntry[] = [
     },
   },
   {
-    slug: "guidup",
-    client: "Guid'Up Tunisia",
-    sector: "Travel / Tourism · Tunisia · Web + Mobile",
-    outcome:
-      "A six-destination travel guide app, admin back-office and landing site, shipped as one product.",
-    caption:
-      "Cultural and ecological guide to northern Tunisia with offline packs, audio guides and bookings. Flutter app in production, Next.js dashboard and site, one monorepo.",
-    url: "https://guidup.tn/",
-    caseStudy: {
-      seoTitle: "Guid'Up: travel guide app and back-office (case study)",
-      metaDescription:
-        "How we delivered Guid'Up: a Flutter travel-guide app with offline packs and audio guides, plus a Next.js back-office and site, from one monorepo.",
-      h1: "Guid'Up: a travel guide app, back-office and site for northern Tunisia",
-      intro:
-        "Guid'Up promotes six under-visited destinations in northern Tunisia — Testour, Téboursouk, Thibar and more — to travellers who want culture and nature off the usual circuit. The founder needed a mobile app, a way to manage content and bookings, and a public site, launched together.",
-      challenge:
-        "Replace an abandoned previous build with a product the client could run herself: multi-destination content, offline use in areas with poor coverage, bookings without online payment at launch, and store-ready quality on a fixed budget.",
-      approach: [
-        "Treated the V2 design board as the single source of truth and rebuilt the app around it, keeping the animations the client loved from the previous version.",
-        "Shipped offline destination packs, OpenStreetMap maps and TTS audio guides with human override, so the app works in the field.",
-        "Set up the client's own store and infrastructure accounts, with InnoviaBurst operating them — no vendor lock-in.",
-        "Delivered app, dashboard, API and site from one monorepo with CI/CD on push to production.",
-      ],
-      built: [
-        "Flutter mobile app in production (email + Google auth, offline packs, bookings)",
-        "Next.js admin dashboard for destinations, points of interest and bookings",
-        "Next.js landing site in an illustrated travel-notebook style",
-        "Node.js API, Dockerised, deployed via GitHub Actions",
-      ],
-      outcome: [
-        "App and site launched together under guidup.tn.",
-        "A client who owns every account and can publish content without a developer.",
-        "Quality gates (analytics, motion, haptics, publish checks) in place from day one.",
-      ],
-      stack: [
-        "Flutter",
-        "MERN · Next.js",
-        "Node.js",
-        "MongoDB",
-        "Docker",
-        "GitHub Actions",
-      ],
-      relatedService: "mvp-development",
-    },
-  },
-  {
     slug: "styly",
     client: "Styly",
     sector: "Marketplace · Mobile-first",

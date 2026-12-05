@@ -70,7 +70,6 @@ const nextConfig: NextConfig = {
         destination: "/work/simplify-kids",
         permanent: true,
       },
-      { source: "/work/guid-up", destination: "/work/guidup", permanent: true },
       {
         source: "/services/fractional-cto-services",
         destination: "/services/fractional-cto",
